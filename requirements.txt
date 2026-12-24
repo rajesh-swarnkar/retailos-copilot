@@ -1,0 +1,9 @@
+google-genai
+pydantic
+python-dotenv
+fastapi
+uvicorn
+psycopg[binary]
+pgvector
+pypdf
+langgraph
